@@ -6,10 +6,10 @@ Requires Neovim 0.10 or later. RGB color support gives the best result.
 
 ## Install with lazy.nvim
 
-Replace `stasontorr-oss` with the GitHub account that hosts the repository. Add this specification to your plugin list, or save it as `lua/plugins/six-seven.lua` in an AstroNvim configuration:
+Replace `YOUR-GITHUB-USERNAME` with the GitHub username of the account that hosts the repository. Add this specification to your plugin list, or save it as `lua/plugins/six-seven.lua` in an AstroNvim configuration:
 
 ```lua
-return { "stasontorr-oss/six-seven.nvim", lazy = false }
+return { "YOUR-GITHUB-USERNAME/six-seven.nvim", lazy = false }
 ```
 
 Restart Neovim and type `:67` followed by Enter. You can also run `:SixSeven`. Press `Esc` or `q` to close the animation early.
