@@ -2,6 +2,8 @@
 
 A 3.6-second pixel-art animation of the 6–7 hand gesture. The palette adapts to the active colorscheme each time the animation opens and preserves its original colors under `miasma`.
 
+![Demo of the :67 hand animation in Neovim](assets/demo.gif)
+
 Requires Neovim 0.10 or later. RGB color support gives the best result.
 
 ## Install with lazy.nvim
